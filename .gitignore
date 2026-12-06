@@ -36,6 +36,7 @@ docs/*
 !docs/status.md
 !docs/scope.md
 !docs/adr/
+!docs/images/
 artifacts/
 开发日志/
 

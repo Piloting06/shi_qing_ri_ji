@@ -2,7 +2,7 @@ const https = require('https');
 
 const RESEND_API_KEY = process.env.RESEND_API_KEY || '';
 const FROM_EMAIL = '拾晴日记 <noreply@sqrj.glxgo.xin>';
-const DEVELOPER_EMAIL = process.env.DEVELOPER_EMAIL || '3281607568@qq.com';
+const DEVELOPER_EMAIL = process.env.DEVELOPER_EMAIL || '';
 
 async function sendViaResend(to, subject, html) {
   const body = JSON.stringify({

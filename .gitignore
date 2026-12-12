@@ -38,6 +38,7 @@ docs/*
 !docs/adr/
 artifacts/
 开发日志/
+软件著作权申请资料/
 
 # 临时文件 / 归档
 *.tar.gz

@@ -4,6 +4,8 @@
 
 <h1 align="center">拾晴日记</h1>
 
+<p align="center">简体中文 | <a href="README.en.md">English</a></p>
+
 <p align="center">天气加心情。写下来，发给 Ta。</p>
 
 「天气 × 心情」的手账日记 App。记下每一条心情时，当时的天气会一起被记住；每一天都是一张笺——节气、题跋、天色，随真实的天气变化。
